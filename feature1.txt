@@ -1,0 +1,2 @@
+Feature 1: initial setup
+Feature 1: enhanced with new options
