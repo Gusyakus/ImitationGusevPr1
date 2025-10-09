@@ -6,3 +6,4 @@ def calculate(a, b):
 
 def multiply(x, y):
     return x * y
+# Modified by person2 in dev2
