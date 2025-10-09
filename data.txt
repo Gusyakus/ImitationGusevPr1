@@ -2,3 +2,4 @@ This is a text file for our project.
 Created by: [Твоё имя]
 Date: 2025-10-10
 Project: Git Practical Work
+Изменение от person2: попилил баги
